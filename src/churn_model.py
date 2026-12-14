@@ -108,6 +108,8 @@ def encode_target(target: pd.Series) -> pd.Series:
         "false": 0,
         "1": 1,
         "0": 0,
+        "1.0": 1,
+        "0.0": 0,
         "churned": 1,
         "stayed": 0,
         "left": 1,
