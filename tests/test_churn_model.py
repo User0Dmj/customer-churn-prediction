@@ -14,6 +14,7 @@ def test_demo_data_is_reproducible():
 def test_encode_target_supports_common_binary_labels():
     values = encode_target(pd.Series(["Yes", "No", "Churned", "Stayed"]))
     assert values.tolist() == [1, 0, 1, 0]
+    assert encode_target(pd.Series([1.0, 0.0])).tolist() == [1, 0]
 
 
 def test_encode_target_rejects_unknown_labels():
